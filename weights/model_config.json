@@ -1,0 +1,39 @@
+{
+  "img_size": 224,
+  "num_classes": 15,
+  "class_names": [
+    "No Finding",
+    "Atelectasis",
+    "Cardiomegaly",
+    "Effusion",
+    "Infiltration",
+    "Mass",
+    "Nodule",
+    "Pneumonia",
+    "Pneumothorax",
+    "Consolidation",
+    "Edema",
+    "Emphysema",
+    "Fibrosis",
+    "Pleural_Thickening",
+    "Hernia"
+  ],
+  "best_thresholds": [
+    0.36670440435409546,
+    0.16160085797309875,
+    0.17268647253513336,
+    0.20045128464698792,
+    0.20397640764713287,
+    0.15672016143798828,
+    0.1294458955526352,
+    0.03534920886158943,
+    0.13433042168617249,
+    0.09627259522676468,
+    0.04965781420469284,
+    0.0925498828291893,
+    0.03312331810593605,
+    0.05621468648314476,
+    0.05497074872255325
+  ],
+  "mean_test_macro_roc_auc": 0.7888186227655335
+}
